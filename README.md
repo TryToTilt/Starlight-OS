@@ -23,7 +23,7 @@ Everything can be changed later under House. A media server (Jellyfin; Emby and 
 
 **Several copies of one film.** Under House, Copies, you say which kinds you want, for example a 4K copy from the disc shown as 15/70 film, a 4K web copy shown as DCP, and a 1080p copy shown as 35 mm film. Each has its own wishes, its own type and its own folder. When you ask for a film you tick the copies you want.
 
-**With the Starlight theater.** This needs Starlight 1.1 or later, which is not out yet. Start Starlight OS once by itself; the theater then finds it. It shows your copies, and films can be asked for on its tablet.
+**With the Starlight theater.** This needs [Starlight](https://github.com/TryToTilt/Starlight) 1.1 or later. Start Starlight OS once by itself; the theater then finds it. It shows your copies, and films can be asked for on its tablet.
 
 **On a phone or a tablet.** House, Phone and tablet. It is off at first, needs a password of your choice and uses Tailscale, so that nothing is open to the internet.
 
