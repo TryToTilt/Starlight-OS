@@ -1,0 +1,24 @@
+Starlight OS: terms of use
+
+By installing or using Starlight OS you agree to these terms.
+
+1. You may use
+Starlight OS is free. You may install and use it for personal, non-commercial purposes, as often and on as many of your own PCs as you like, with Starlight or on its own.
+
+2. Please do not
+- sell Starlight OS or charge for access to it
+- upload Starlight OS anywhere else or pass on copies of it. Link to its original page instead
+- change, rebuild or recreate Starlight OS, or have an AI tool do it, unless the original author agrees
+- take its code, pictures or design out of it to use or pass on separately
+That its files can be read as text does not make it open source.
+These limits do not apply to parts that come under their own open license (see 4), and they do not limit rights that the law gives you.
+
+3. Your movies and services
+Starlight OS comes without movies and without any provider or indexer. You choose what you connect and what you fetch. Fetch only what you have the right to, and follow the rules of the services you use.
+
+4. Parts by others
+Some parts come under their own licenses: Node.js, and FFmpeg under the LGPL. They are listed in NOTICE.txt, with the full texts in the folder "licenses". For those parts, their licenses come first. FFmpeg is a separate, unchanged program; you may replace it with your own version, and you may examine Starlight OS as far as that is needed to do so.
+This product uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.
+
+5. No warranty
+Starlight OS is a free hobby project, provided "as is". To the fullest extent permitted by law, there are no representations, warranties or conditions of any kind, express or implied, including merchantability, fitness for a particular purpose, title and non-infringement, and the makers of Starlight OS are not liable for any damage or loss from its use.

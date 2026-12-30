@@ -1,0 +1,17 @@
+Starlight OS 0.1.0: parts by others
+
+Starlight OS itself comes under LICENSE.txt. These parts come under their own licenses.
+
+Node.js v25.9.0, MIT License and the licenses of its parts. It is inside StarlightOSCore.exe.
+  License: licenses\Node.js.txt
+  Source: https://github.com/nodejs/node
+
+Microsoft WebView2 (Microsoft.Web.WebView2.Core.dll and WebView2Loader.dll), Copyright (C) Microsoft Corporation, unchanged.
+  License: licenses\WebView2.txt
+
+FFmpeg n8.1.4-54-gc9f829d653, LGPL 3 or later, build by BtbN/FFmpeg-Builds, run as a separate program, unchanged.
+  Folder: tools\ffmpeg. You may replace it with your own version.
+  License: licenses\FFmpeg-LGPL-3.txt and the GPL 3 it refers to, licenses\FFmpeg-GPL-3.txt. How it was built: licenses\FFmpeg-BUILD.txt
+  Source: https://git.ffmpeg.org/ffmpeg.git and https://github.com/BtbN/FFmpeg-Builds
+
+This product uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.
